@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.15.0"
+  version: "0.15.1"
 
 package:
   name: ag_ui_adk
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/ag_ui_adk/ag_ui_adk-${{ version }}.tar.gz
-  sha256: 08a51a85943f08923c10c31335a7eeed56c146bc2241c08e7f30c39113c8a959
+  sha256: 093328a94e3c239061584a50607d4f289cd60246833ffdf0a74c8fb90681e704
 
 build:
   number: 0
